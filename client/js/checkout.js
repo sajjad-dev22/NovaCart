@@ -17,7 +17,7 @@ async function placeOrder() {
         document.getElementById("state").value + " - " +
         document.getElementById("pincode").value;
 
-    const res = await fetch("http://localhost:5000/api/orders", {
+    const res = await fetch("/api/orders", {
 
         method: "POST",
 
