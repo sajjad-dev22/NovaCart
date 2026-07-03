@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/api/products";
+const API = "https://novacart-8ksd.onrender.com/api/products";
 
 let products = [];
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
