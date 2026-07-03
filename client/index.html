@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🛍️ <span>NovaCart</span>
+</div>
+
+<div class="search">
+<!-- 
+<input type="text" placeholder="Search Products"> -->
+<input type="text" id="search" placeholder="Search Products">
+
+<button>
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+</div>
+
+<div class="menu">
+
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+
+<!-- <div class="cart">
+<i class="fa-solid fa-cart-shopping"></i>
+<span id="count">0</span>
+</div> -->
+<a href="cart.html" class="cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="count">0</span>
+</a>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Big Summer Sale</h1>
+
+<p>Up To 60% OFF</p>
+
+<!-- <button>Shop Now</button> -->
+ <button onclick="document.querySelector('.products').scrollIntoView({behavior:'smooth'})">
+Shop Now
+</button>
+
+</div>
+
+</section>
+<!-- ................................ -->
+ <section class="offer-banner">
+
+<div class="offer-box">
+<h2>🔥 Mega Sale</h2>
+<p>Up To 70% OFF On Electronics</p>
+</div>
+
+<div class="offer-box">
+<h2>🚚 Free Delivery</h2>
+<p>On Orders Above ₹999</p>
+</div>
+
+<div class="offer-box">
+<h2>💳 Secure Payment</h2>
+<p>100% Safe Transactions</p>
+</div>
+
+</section>
+<!-- ................................ -->
+ <section class="category">
+
+<button onclick="filterProduct('All')">All</button>
+
+<button onclick="filterProduct('Laptop')">Laptop</button>
+
+<button onclick="filterProduct('Mobile')">Mobile</button>
+
+<button onclick="filterProduct('Watch')">Watch</button>
+
+<button onclick="filterProduct('Headphone')">Headphone</button>
+
+</section>
+
+<!-- ................................ -->
+ <section class="featured">
+
+<h2>Featured Categories</h2>
+
+<div class="featured-grid">
+
+<div class="feature-card">
+💻
+<h3>Laptops</h3>
+</div>
+
+<div class="feature-card">
+📱
+<h3>Mobiles</h3>
+</div>
+
+<div class="feature-card">
+⌚
+<h3>Smart Watches</h3>
+</div>
+
+<div class="feature-card">
+🎧
+<h3>Headphones</h3>
+</div>
+
+</div>
+
+</section>
+<!-- ................................ -->
+<section class="products">
+
+<h2>Featured Products</h2>
+
+<div id="product-list"></div>
+
+</section>
+<!-- ................................ -->
+<section class="reviews">
+
+<h2>What Our Customers Say</h2>
+
+<div class="review-container">
+
+<div class="review-card">
+⭐⭐⭐⭐⭐
+<p>"Amazing quality products and super fast delivery."</p>
+<h4>- Rahul Kumar</h4>
+</div>
+
+<div class="review-card">
+⭐⭐⭐⭐⭐
+<p>"Best shopping experience. Highly recommended!"</p>
+<h4>- Priya Sharma</h4>
+</div>
+
+<div class="review-card">
+⭐⭐⭐⭐☆
+<p>"Affordable prices and excellent customer support."</p>
+<h4>- Aman Verma</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- ................................ -->
+<section class="newsletter">
+
+<h2>Subscribe To Our Newsletter</h2>
+
+<p>Get latest offers and discounts.</p>
+
+<input type="email" placeholder="Enter Your Email">
+
+<button>Subscribe</button>
+
+</section>
+<script src="js/script.js"></script>
+
+<footer class="footer">
+
+    <h3>🛒 NovaCart</h3>
+
+    <p>Your One-Stop Shop for Electronics & Gadgets</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </div>
+ <div class="footer-social">
+  <a href="https://github.com/"><i class="fab fa-github"></i></a>
+  <a href="https://www.linkedin.com/feed/"><i class="fab fa-linkedin"></i></a>
+  <a href="https://www.instagram.com/call.me.sajju/?hl=en"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.facebook.com/md.sajjadraj.353"><i class="fab fa-facebook"></i></a>
+</div>
+
+    <p class="copyright">
+        © 2026 NovaCart. All Rights Reserved.
+    </p>
+
+    <p class="credit">
+        Designed & Developed by <strong>Sajjad</strong>
+    </p>
+
+</footer>
+
+</body>
+</html>
