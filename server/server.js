@@ -29,7 +29,12 @@ app.use("/api/orders", orderRoutes);
 // ===============================
 // 🚀 FRONTEND SERVE (IMPORTANT)
 // ===============================
-
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    status: "OK",
+    message: "Server is running",
+  });
+});
 // client folder ko serve karega
 app.use(express.static(path.join(__dirname, "../client")));
 
