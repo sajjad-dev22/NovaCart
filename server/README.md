@@ -1,6 +1,7 @@
-# CodeAlpha E-commerce Store
+# NovaCart E-commerce Store
 
 ## Tech Stack
+
 - HTML
 - CSS
 - JavaScript
